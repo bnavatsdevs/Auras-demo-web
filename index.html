@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auras | Independent music label and artist collective</title>
+<meta name="description" content="Auras is an independent music label, artist collective and creative production house.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auras | Independent music label and artist collective">
+<meta property="og:description" content="Auras is an independent music label, artist collective and creative production house.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#f1ede3">
+<link rel="icon" href="assets/img/icon-180.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="page-index">
+<a class="skip" href="#main">Skip to content</a>
+<div class="loader" aria-hidden="true"><img src="assets/img/mark-light.png" alt=""></div>
+<header class="top">
+  <a class="brand" href="index.html"><img src="assets/img/mark-dark.png" alt="" width="34" height="34"><span>AURAS</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="music.html">Music</a><a href="artists.html">Artists</a><a href="about.html">About</a><a href="studio.html">Studio</a><a href="community.html">Community</a><a href="contact.html">Contact</a></nav>
+  <a class="btn btn-red" href="contact.html">Get in touch</a>
+</header>
+<div class="rail" aria-hidden="true"></div>
+<main id="main">
+
+<section class="hero">
+  <h1 class="giant hero-title"><span>Sound has</span><span>an aura</span></h1>
+  <div class="vinyl hero-vinyl" aria-hidden="true"><div class="label"><img src="assets/img/mark-light.png" alt=""></div></div>
+  <div class="hero-copy"><p class="kicker">Independent music &middot; creative house</p><h2>Label, collective,<br>studio</h2><p>We make, release and look after music, with the pictures and stories that go with it.</p><a class="btn" href="music.html">Listen now</a></div>
+  <dl class="facts"><div><dt>Label</dt><dd>Releases</dd></div><div><dt>Collective</dt><dd>Artists</dd></div><div><dt>Studio</dt><dd>Sound + film</dd></div></dl>
+</section>
+<section class="band"><div class="band-art"><div class="vinyl small" aria-hidden="true"><div class="label"><img src="assets/img/mark-light.png" alt=""></div></div></div><div><h2>Featured <em>track</em></h2><p class="meta">Demo audio until real releases are added</p><button class="btn btn-light" data-play="0">Play featured track</button></div></section>
+<section class="wrap"><p class="kicker">Latest releases</p><h2 class="giant mid">On rotation</h2><ol class="tracks" data-tracks></ol><a class="btn" href="music.html">All music</a></section>
+<section class="dark"><div class="wrap split"><div><p class="kicker">Who we are</p><h2>A few words about <em>Auras</em></h2><p class="lead">A home for independent artists, where a song gets a producer, a visual world and a release plan under one roof.</p><a class="btn btn-light" href="about.html">Our story</a></div><div class="orb reveal"><img src="assets/img/mark-light.png" alt="Auras star mark"></div></div></section>
+<section class="redfield"><div class="wrap"><h2 class="giant mid">Coming next</h2><div class="upcoming" data-upcoming></div></div></section>
+<section class="wrap"><p class="kicker">The collective</p><h2 class="giant mid">Artists</h2><div class="circles" data-artists="short"></div><a class="btn" href="artists.html">Meet the artists</a></section>
+<section class="wrap center"><p class="kicker">Creative services</p><h2 class="giant mid red">What we make</h2><div class="splats"><article class="splat red reveal"><h3>Music production</h3><p>Songwriting, arrangement, recording and mixing.</p></article><article class="splat ink reveal"><h3>Visual production</h3><p>Music videos, artwork and cinematography.</p></article><article class="splat red reveal"><h3>Artist management</h3><p>Planning releases and building artist careers.</p></article></div></section>
+
+</main>
+<footer class="foot">
+  <img src="assets/img/mark-light.png" alt="" width="64" height="64">
+  <p class="giant" aria-hidden="true">AURAS</p>
+  <p>Independent music label, artist collective and creative production house.</p>
+  <nav aria-label="Footer"><a href="index.html" aria-current="page">Home</a><a href="music.html">Music</a><a href="artists.html">Artists</a><a href="about.html">About</a><a href="studio.html">Studio</a><a href="community.html">Community</a><a href="contact.html">Contact</a></nav>
+  <ul class="social" data-social></ul>
+</footer>
+<section class="player" aria-label="Music player">
+  <div class="disc" aria-hidden="true"></div>
+  <p class="now"><strong id="p-title">Select a track</strong><span id="p-artist"></span></p>
+  <div class="ctl">
+    <button id="p-prev" aria-label="Previous track">&#9198;&#xFE0E;</button>
+    <button id="p-play" aria-label="Play">&#9654;&#xFE0E;</button>
+    <button id="p-next" aria-label="Next track">&#9197;&#xFE0E;</button>
+  </div>
+  <label class="seek"><span id="p-cur">0:00</span><input id="p-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek"><span id="p-dur">0:00</span></label>
+  <label class="vol">Vol <input id="p-vol" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume"></label>
+  <audio id="audio" preload="metadata"></audio>
+</section>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

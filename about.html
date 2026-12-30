@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | Auras</title>
+<meta name="description" content="The story, philosophy and mission of Auras.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About | Auras">
+<meta property="og:description" content="The story, philosophy and mission of Auras.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#f1ede3">
+<link rel="icon" href="assets/img/icon-180.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="page-about">
+<a class="skip" href="#main">Skip to content</a>
+<div class="loader" aria-hidden="true"><img src="assets/img/mark-light.png" alt=""></div>
+<header class="top">
+  <a class="brand" href="index.html"><img src="assets/img/mark-dark.png" alt="" width="34" height="34"><span>AURAS</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="music.html">Music</a><a href="artists.html">Artists</a><a href="about.html" aria-current="page">About</a><a href="studio.html">Studio</a><a href="community.html">Community</a><a href="contact.html">Contact</a></nav>
+  <a class="btn btn-red" href="contact.html">Get in touch</a>
+</header>
+<div class="rail" aria-hidden="true"></div>
+<main id="main">
+<section class="phead"><p class="kicker">Brand story</p><h1 class="giant">About</h1><p class="lead">An independent house for music and the images around it.</p></section>
+<section class="wrap split"><div class="copy"><h2>Philosophy</h2><p>Every song has an atmosphere. Our work is to protect it, from the first demo to the final frame.</p><h2>Mission</h2><p>Give independent artists production, visuals and management without asking them to lose their own voice.</p><h2>Vision</h2><p>A collective known for work you can recognise before you see the name.</p></div><div class="vinyl mid-vinyl" aria-hidden="true"><div class="label"><img src="assets/img/mark-light.png" alt=""></div></div></section>
+<section class="dark"><div class="wrap"><h2>History</h2><p class="lead">Dates and milestones will appear here once confirmed.</p></div></section>
+</main>
+<footer class="foot">
+  <img src="assets/img/mark-light.png" alt="" width="64" height="64">
+  <p class="giant" aria-hidden="true">AURAS</p>
+  <p>Independent music label, artist collective and creative production house.</p>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="music.html">Music</a><a href="artists.html">Artists</a><a href="about.html" aria-current="page">About</a><a href="studio.html">Studio</a><a href="community.html">Community</a><a href="contact.html">Contact</a></nav>
+  <ul class="social" data-social></ul>
+</footer>
+<section class="player" aria-label="Music player">
+  <div class="disc" aria-hidden="true"></div>
+  <p class="now"><strong id="p-title">Select a track</strong><span id="p-artist"></span></p>
+  <div class="ctl">
+    <button id="p-prev" aria-label="Previous track">&#9198;&#xFE0E;</button>
+    <button id="p-play" aria-label="Play">&#9654;&#xFE0E;</button>
+    <button id="p-next" aria-label="Next track">&#9197;&#xFE0E;</button>
+  </div>
+  <label class="seek"><span id="p-cur">0:00</span><input id="p-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek"><span id="p-dur">0:00</span></label>
+  <label class="vol">Vol <input id="p-vol" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume"></label>
+  <audio id="audio" preload="metadata"></audio>
+</section>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
